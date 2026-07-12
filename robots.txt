@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cherryai-br.github.io/missao-gta6/sitemap.xml
